@@ -1,0 +1,14 @@
+D:\Linh\Project\ProjectToLearn\ContactList\bin\Debug\net8.0\ContactList.exe
+D:\Linh\Project\ProjectToLearn\ContactList\bin\Debug\net8.0\ContactList.deps.json
+D:\Linh\Project\ProjectToLearn\ContactList\bin\Debug\net8.0\ContactList.runtimeconfig.json
+D:\Linh\Project\ProjectToLearn\ContactList\bin\Debug\net8.0\ContactList.dll
+D:\Linh\Project\ProjectToLearn\ContactList\bin\Debug\net8.0\ContactList.pdb
+D:\Linh\Project\ProjectToLearn\ContactList\obj\Debug\net8.0\ContactList.GeneratedMSBuildEditorConfig.editorconfig
+D:\Linh\Project\ProjectToLearn\ContactList\obj\Debug\net8.0\ContactList.AssemblyInfoInputs.cache
+D:\Linh\Project\ProjectToLearn\ContactList\obj\Debug\net8.0\ContactList.AssemblyInfo.cs
+D:\Linh\Project\ProjectToLearn\ContactList\obj\Debug\net8.0\ContactList.csproj.CoreCompileInputs.cache
+D:\Linh\Project\ProjectToLearn\ContactList\obj\Debug\net8.0\ContactList.dll
+D:\Linh\Project\ProjectToLearn\ContactList\obj\Debug\net8.0\refint\ContactList.dll
+D:\Linh\Project\ProjectToLearn\ContactList\obj\Debug\net8.0\ContactList.pdb
+D:\Linh\Project\ProjectToLearn\ContactList\obj\Debug\net8.0\ContactList.genruntimeconfig.cache
+D:\Linh\Project\ProjectToLearn\ContactList\obj\Debug\net8.0\ref\ContactList.dll

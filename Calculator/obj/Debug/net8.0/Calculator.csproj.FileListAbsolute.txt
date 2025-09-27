@@ -1,0 +1,14 @@
+D:\Linh\Project\ProjectToLearn\Calculator\bin\Debug\net8.0\Calculator.exe
+D:\Linh\Project\ProjectToLearn\Calculator\bin\Debug\net8.0\Calculator.deps.json
+D:\Linh\Project\ProjectToLearn\Calculator\bin\Debug\net8.0\Calculator.runtimeconfig.json
+D:\Linh\Project\ProjectToLearn\Calculator\bin\Debug\net8.0\Calculator.dll
+D:\Linh\Project\ProjectToLearn\Calculator\bin\Debug\net8.0\Calculator.pdb
+D:\Linh\Project\ProjectToLearn\Calculator\obj\Debug\net8.0\Calculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Linh\Project\ProjectToLearn\Calculator\obj\Debug\net8.0\Calculator.AssemblyInfoInputs.cache
+D:\Linh\Project\ProjectToLearn\Calculator\obj\Debug\net8.0\Calculator.AssemblyInfo.cs
+D:\Linh\Project\ProjectToLearn\Calculator\obj\Debug\net8.0\Calculator.csproj.CoreCompileInputs.cache
+D:\Linh\Project\ProjectToLearn\Calculator\obj\Debug\net8.0\Calculator.dll
+D:\Linh\Project\ProjectToLearn\Calculator\obj\Debug\net8.0\refint\Calculator.dll
+D:\Linh\Project\ProjectToLearn\Calculator\obj\Debug\net8.0\Calculator.pdb
+D:\Linh\Project\ProjectToLearn\Calculator\obj\Debug\net8.0\Calculator.genruntimeconfig.cache
+D:\Linh\Project\ProjectToLearn\Calculator\obj\Debug\net8.0\ref\Calculator.dll

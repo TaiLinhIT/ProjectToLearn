@@ -1,0 +1,14 @@
+D:\Linh\Project\ProjectToLearn\StudentManagementAdvanced\bin\Debug\net8.0\StudentManagementAdvanced.exe
+D:\Linh\Project\ProjectToLearn\StudentManagementAdvanced\bin\Debug\net8.0\StudentManagementAdvanced.deps.json
+D:\Linh\Project\ProjectToLearn\StudentManagementAdvanced\bin\Debug\net8.0\StudentManagementAdvanced.runtimeconfig.json
+D:\Linh\Project\ProjectToLearn\StudentManagementAdvanced\bin\Debug\net8.0\StudentManagementAdvanced.dll
+D:\Linh\Project\ProjectToLearn\StudentManagementAdvanced\bin\Debug\net8.0\StudentManagementAdvanced.pdb
+D:\Linh\Project\ProjectToLearn\StudentManagementAdvanced\obj\Debug\net8.0\StudentManagementAdvanced.GeneratedMSBuildEditorConfig.editorconfig
+D:\Linh\Project\ProjectToLearn\StudentManagementAdvanced\obj\Debug\net8.0\StudentManagementAdvanced.AssemblyInfoInputs.cache
+D:\Linh\Project\ProjectToLearn\StudentManagementAdvanced\obj\Debug\net8.0\StudentManagementAdvanced.AssemblyInfo.cs
+D:\Linh\Project\ProjectToLearn\StudentManagementAdvanced\obj\Debug\net8.0\StudentManagementAdvanced.csproj.CoreCompileInputs.cache
+D:\Linh\Project\ProjectToLearn\StudentManagementAdvanced\obj\Debug\net8.0\StudentManagementAdvanced.dll
+D:\Linh\Project\ProjectToLearn\StudentManagementAdvanced\obj\Debug\net8.0\refint\StudentManagementAdvanced.dll
+D:\Linh\Project\ProjectToLearn\StudentManagementAdvanced\obj\Debug\net8.0\StudentManagementAdvanced.pdb
+D:\Linh\Project\ProjectToLearn\StudentManagementAdvanced\obj\Debug\net8.0\StudentManagementAdvanced.genruntimeconfig.cache
+D:\Linh\Project\ProjectToLearn\StudentManagementAdvanced\obj\Debug\net8.0\ref\StudentManagementAdvanced.dll

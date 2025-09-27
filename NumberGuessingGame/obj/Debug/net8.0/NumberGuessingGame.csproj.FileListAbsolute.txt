@@ -1,0 +1,14 @@
+D:\Linh\Project\ProjectToLearn\NumberGuessingGame\bin\Debug\net8.0\NumberGuessingGame.exe
+D:\Linh\Project\ProjectToLearn\NumberGuessingGame\bin\Debug\net8.0\NumberGuessingGame.deps.json
+D:\Linh\Project\ProjectToLearn\NumberGuessingGame\bin\Debug\net8.0\NumberGuessingGame.runtimeconfig.json
+D:\Linh\Project\ProjectToLearn\NumberGuessingGame\bin\Debug\net8.0\NumberGuessingGame.dll
+D:\Linh\Project\ProjectToLearn\NumberGuessingGame\bin\Debug\net8.0\NumberGuessingGame.pdb
+D:\Linh\Project\ProjectToLearn\NumberGuessingGame\obj\Debug\net8.0\NumberGuessingGame.GeneratedMSBuildEditorConfig.editorconfig
+D:\Linh\Project\ProjectToLearn\NumberGuessingGame\obj\Debug\net8.0\NumberGuessingGame.AssemblyInfoInputs.cache
+D:\Linh\Project\ProjectToLearn\NumberGuessingGame\obj\Debug\net8.0\NumberGuessingGame.AssemblyInfo.cs
+D:\Linh\Project\ProjectToLearn\NumberGuessingGame\obj\Debug\net8.0\NumberGuessingGame.csproj.CoreCompileInputs.cache
+D:\Linh\Project\ProjectToLearn\NumberGuessingGame\obj\Debug\net8.0\NumberGuessingGame.dll
+D:\Linh\Project\ProjectToLearn\NumberGuessingGame\obj\Debug\net8.0\refint\NumberGuessingGame.dll
+D:\Linh\Project\ProjectToLearn\NumberGuessingGame\obj\Debug\net8.0\NumberGuessingGame.pdb
+D:\Linh\Project\ProjectToLearn\NumberGuessingGame\obj\Debug\net8.0\NumberGuessingGame.genruntimeconfig.cache
+D:\Linh\Project\ProjectToLearn\NumberGuessingGame\obj\Debug\net8.0\ref\NumberGuessingGame.dll
